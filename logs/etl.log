@@ -1,0 +1,99 @@
+2026-12-18 12:00:14,297 | INFO | ETL Pipeline Started
+2026-12-18 12:00:14,298 | INFO | Extraction stage started
+2026-12-18 12:00:14,844 | INFO | Alexandria: request succeeded (HTTP 200, attempt 1)
+2026-12-18 12:00:15,373 | INFO | Cairo: request succeeded (HTTP 200, attempt 1)
+2026-12-18 12:00:15,985 | INFO | Giza: request succeeded (HTTP 200, attempt 1)
+2026-12-18 12:00:16,653 | INFO | Tanta: request succeeded (HTTP 200, attempt 1)
+2026-12-18 12:00:17,215 | INFO | Mansoura: request succeeded (HTTP 200, attempt 1)
+2026-12-18 12:00:17,218 | INFO | Saved 5 observations to raw_weather_data.json
+2026-12-18 12:00:17,218 | INFO | Extracted records: 5
+2026-12-18 12:00:17,219 | INFO | Extraction stage finished
+2026-12-18 12:00:17,219 | INFO | Transformation stage started
+2026-12-18 12:00:17,304 | INFO | Transformed records: 5
+2026-12-18 12:00:17,305 | INFO | Valid records: 5
+2026-12-18 12:00:17,305 | INFO | Rejected records: 0
+2026-12-18 12:00:17,305 | INFO | Transformation stage finished
+2026-12-18 12:00:17,305 | INFO | Loading stage started
+2026-12-18 12:00:33,036 | ERROR | Database connection failed: ('08001', '[08001] [Microsoft][ODBC Driver 17 for SQL Server]SQL Server Network Interfaces: Error Locating Server/Instance Specified [xFFFFFFFF].  (-1) (SQLDriverConnect); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired (0); [08001] [Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. (-1)')
+2026-12-18 12:00:33,037 | CRITICAL | Pipeline failed: database connection error
+2026-12-18 12:05:22,491 | INFO | ETL Pipeline Started
+2026-12-18 12:05:22,492 | INFO | Extraction stage started
+2026-12-18 12:05:23,064 | INFO | Alexandria: request succeeded (HTTP 200, attempt 1)
+2026-12-18 12:05:23,580 | INFO | Cairo: request succeeded (HTTP 200, attempt 1)
+2026-12-18 12:05:24,107 | INFO | Giza: request succeeded (HTTP 200, attempt 1)
+2026-12-18 12:05:24,627 | INFO | Tanta: request succeeded (HTTP 200, attempt 1)
+2026-12-18 12:05:25,150 | INFO | Mansoura: request succeeded (HTTP 200, attempt 1)
+2026-12-18 12:05:25,152 | INFO | Saved 5 observations to raw_weather_data.json
+2026-12-18 12:05:25,153 | INFO | Extracted records: 5
+2026-12-18 12:05:25,153 | INFO | Extraction stage finished
+2026-12-18 12:05:25,153 | INFO | Transformation stage started
+2026-12-18 12:05:25,193 | INFO | Transformed records: 5
+2026-12-18 12:05:25,193 | INFO | Valid records: 5
+2026-12-18 12:05:25,193 | INFO | Rejected records: 0
+2026-12-18 12:05:25,193 | INFO | Transformation stage finished
+2026-12-18 12:05:25,194 | INFO | Loading stage started
+2026-12-18 12:05:25,308 | INFO | Transaction committed
+2026-12-18 12:05:25,309 | INFO | Inserted records: 5
+2026-12-18 12:05:25,309 | INFO | Skipped duplicates: 0
+2026-12-18 12:05:25,310 | INFO | Loading stage finished
+2026-12-18 12:05:25,310 | INFO | Pipeline completed successfully
+2026-12-18 12:10:01,752 | INFO | ETL Pipeline Started
+2026-12-18 12:10:01,752 | INFO | Extraction stage started
+2026-12-18 12:10:01,772 | INFO | Extracted records: 5
+2026-12-18 12:10:01,772 | INFO | Extraction stage finished
+2026-12-18 12:10:01,772 | INFO | Transformation stage started
+2026-12-18 12:10:01,809 | INFO | Transformed records: 5
+2026-12-18 12:10:01,809 | INFO | Valid records: 5
+2026-12-18 12:10:01,810 | INFO | Rejected records: 0
+2026-12-18 12:10:01,810 | INFO | Transformation stage finished
+2026-12-18 12:10:01,810 | INFO | Loading stage started
+2026-12-18 12:10:01,906 | INFO | Transaction committed
+2026-12-18 12:10:01,907 | INFO | Inserted records: 0
+2026-12-18 12:10:01,907 | INFO | Skipped duplicates: 5
+2026-12-18 12:10:01,908 | INFO | Loading stage finished
+2026-12-18 12:10:01,908 | INFO | Pipeline completed successfully
+2026-12-18 12:10:05,689 | INFO | ETL Pipeline Started
+2026-12-18 12:10:05,690 | INFO | Extraction stage started
+2026-12-18 12:10:05,690 | INFO | Extracted records: 5
+2026-12-18 12:10:05,691 | INFO | Extraction stage finished
+2026-12-18 12:10:05,691 | INFO | Transformation stage started
+2026-12-18 12:10:05,725 | INFO | Transformed records: 5
+2026-12-18 12:10:05,726 | INFO | Valid records: 5
+2026-12-18 12:10:05,726 | INFO | Rejected records: 0
+2026-12-18 12:10:05,726 | INFO | Transformation stage finished
+2026-12-18 12:10:05,726 | INFO | Loading stage started
+2026-12-18 12:10:05,778 | INFO | Transaction committed
+2026-12-18 12:10:05,778 | INFO | Inserted records: 0
+2026-12-18 12:10:05,779 | INFO | Skipped duplicates: 5
+2026-12-18 12:10:05,779 | INFO | Loading stage finished
+2026-12-18 12:10:05,779 | INFO | Pipeline completed successfully
+2026-12-18 12:10:08,879 | INFO | ETL Pipeline Started
+2026-12-18 12:10:08,879 | INFO | Extraction stage started
+2026-12-18 12:10:08,879 | INFO | Extracted records: 5
+2026-12-18 12:10:08,880 | INFO | Extraction stage finished
+2026-12-18 12:10:08,880 | INFO | Transformation stage started
+2026-12-18 12:10:08,916 | INFO | Transformed records: 5
+2026-12-18 12:10:08,917 | INFO | Valid records: 5
+2026-12-18 12:10:08,917 | INFO | Rejected records: 0
+2026-12-18 12:10:08,917 | INFO | Transformation stage finished
+2026-12-18 12:10:08,917 | INFO | Loading stage started
+2026-12-18 12:10:08,972 | INFO | Transaction committed
+2026-12-18 12:10:08,973 | INFO | Inserted records: 0
+2026-12-18 12:10:08,973 | INFO | Skipped duplicates: 5
+2026-12-18 12:10:08,973 | INFO | Loading stage finished
+2026-12-18 12:10:08,973 | INFO | Pipeline completed successfully
+2026-12-18 12:14:46,317 | INFO | ETL Pipeline Started
+2026-12-18 12:14:46,318 | INFO | Extraction stage started
+2026-12-18 12:14:46,318 | INFO | Extracted records: 5
+2026-12-18 12:14:46,319 | INFO | Extraction stage finished
+2026-12-18 12:14:46,319 | INFO | Transformation stage started
+2026-12-18 12:14:46,355 | INFO | Transformed records: 5
+2026-12-18 12:14:46,356 | INFO | Valid records: 5
+2026-12-18 12:14:46,356 | INFO | Rejected records: 0
+2026-12-18 12:14:46,356 | INFO | Transformation stage finished
+2026-12-18 12:14:46,356 | INFO | Loading stage started
+2026-12-18 12:14:46,450 | INFO | Transaction committed
+2026-12-18 12:14:46,451 | INFO | Inserted records: 0
+2026-12-18 12:14:46,451 | INFO | Skipped duplicates: 5
+2026-12-18 12:14:46,451 | INFO | Loading stage finished
+2026-12-18 12:14:46,451 | INFO | Pipeline completed successfully

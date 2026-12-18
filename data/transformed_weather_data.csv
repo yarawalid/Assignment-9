@@ -1,0 +1,6 @@
+CityID,CityName,CountryCode,Latitude,Longitude,Temperature,FeelsLike,MinTemperature,MaxTemperature,Humidity,Pressure,WindSpeed,Cloudiness,WeatherCondition,WeatherDescription,ObservationDateTime,TemperatureDifference,LoadDateTime
+360015,Ash Shāţibī,EG,31.2001,29.9187,17.9,17.52,17.9,17.9,68,1026,4.12,40,Clouds,scattered clouds,2026-12-18 10:00:13,0.38,2026-12-18 10:14:46.331258
+7922173,Al ‘Atabah,EG,30.0444,31.2357,18.33,17.47,17.92,18.33,48,1025,1.54,8,Haze,haze,2026-12-18 09:59:18,0.86,2026-12-18 10:14:46.331258
+360995,Giza,EG,30.0131,31.2089,18.4,17.52,17.99,18.4,47,1025,0.75,8,Clear,clear sky,2026-12-18 09:59:58,0.88,2026-12-18 10:14:46.331258
+347497,Tanta,EG,30.7865,31.0004,20.8,20.08,20.8,20.8,44,1025,2.41,5,Clear,clear sky,2026-12-18 10:00:15,0.72,2026-12-18 10:14:46.331258
+360761,Al Mansurah,EG,31.0409,31.3785,20.43,19.7,20.43,20.43,45,1025,2.12,9,Clear,clear sky,2026-12-18 10:00:10,0.73,2026-12-18 10:14:46.331258
